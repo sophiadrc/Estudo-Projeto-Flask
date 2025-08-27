@@ -1,5 +1,5 @@
 from app import app,db
-from flask import render_template, url_for ,request,redirect
+from flask import render_template, url_for, request, redirect
 from app.forms import contatoForm, Userform, LoginForm, PostForm, PostComentarioForm
 from app.models import Contato, Post
 from flask_login import login_user, logout_user, current_user, login_required
